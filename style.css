@@ -1,0 +1,64 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff0e5;
+    margin: 0;
+    padding: 30px;
+}
+
+div {
+    background-color: white;
+    max-width: 500px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 15px;
+    border-top: 6px solid #ff7043;
+    box-shadow: 0 4px 15px #ddd;
+}
+
+h1 {
+    color: #e85d35;
+    text-align: center;
+    font-size: 24px;
+}
+
+label {
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 8px;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="tel"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-top: 5px;
+}
+
+input[type="radio"] {
+    width: auto;
+}
+
+button {
+    background-color: #ff7043;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button[type="reset"] {
+    background-color: #ddd;
+    color: #333;
+}
