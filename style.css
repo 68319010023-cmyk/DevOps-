@@ -1,64 +1,129 @@
 
-* {
-    box-sizing: border-box;
-}
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>ฟอร์มสมัครงานวิ่ง</title>
 
-body {
-    font-family: Arial, sans-serif;
-    background-color: #fff0e5;
-    margin: 0;
-    padding: 30px;
-}
+    <style>
+    * {
+        box-sizing: border-box;
+    }
 
-div {
-    background-color: white;
-    max-width: 500px;
-    margin: auto;
-    padding: 30px;
-    border-radius: 15px;
-    border-top: 6px solid #ff7043;
-    box-shadow: 0 4px 15px #ddd;
-}
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #fff0e5;
+        margin: 0;
+        padding: 30px;
+    }
 
-h1 {
-    color: #e85d35;
-    text-align: center;
-    font-size: 24px;
-}
+    div {
+        background-color: white;
+        max-width: 500px;
+        margin: auto;
+        padding: 30px;
+        border-radius: 15px;
+        border-top: 6px solid #ff7043;
+        box-shadow: 0 4px 15px #ddd;
+    }
 
-label {
-    font-weight: bold;
-    display: inline-block;
-    margin-bottom: 8px;
-}
+    h1 {
+        color: #e85d35;
+        text-align: center;
+        font-size: 24px;
+    }
 
-input[type="text"],
-input[type="number"],
-input[type="tel"],
-input[type="email"],
-select,
-textarea {
-    width: 100%;
-    padding: 12px;
-    border: 1px solid #ddd;
-    border-radius: 8px;
-    margin-top: 5px;
-}
+    label {
+        font-weight: bold;
+        display: inline-block;
+        margin-bottom: 8px;
+    }
 
-input[type="radio"] {
-    width: auto;
-}
+    input[type="text"],
+    input[type="number"],
+    input[type="tel"],
+    input[type="email"],
+    select,
+    textarea {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        margin-top: 5px;
+    }
 
-button {
-    background-color: #ff7043;
-    color: white;
-    border: none;
-    padding: 12px 20px;
-    border-radius: 8px;
-    cursor: pointer;
-}
+    input[type="radio"] {
+        width: auto;
+    }
 
-button[type="reset"] {
-    background-color: #ddd;
-    color: #333;
-}
+    button {
+        background-color: #ff7043;
+        color: white;
+        border: none;
+        padding: 12px 20px;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+
+    button[type="reset"] {
+        background-color: #ddd;
+        color: #333;
+    }
+    </style>
+</head>
+
+<body>
+<div>
+    <h1>ฟอร์มใบสมัครงานวิ่ง Singburi Mini Marathon</h1>
+
+    <form action="register_run.php" method="post">
+
+        <label>ชื่อ-นามสกุล:</label>
+        <input type="text" name="fullname"
+        placeholder="กรอกชื่อ-นามสกุล" required>
+        <br><br>
+
+        <label>อายุ:</label>
+        <input type="number" name="age" min="10" max="100" required> ปี
+        <br><br>
+
+        <label>เพศ:</label>
+        <input type="radio" name="gender" value="male"> ชาย
+        <input type="radio" name="gender" value="female"> หญิง
+        <br><br>
+
+        <label>หมายเลขโทรศัพท์:</label>
+        <input type="tel" name="phone"
+        placeholder="เช่น 0812345678" required>
+        <br><br>
+
+        <label>อีเมล:</label>
+        <input type="email" name="email"
+        placeholder="example@email.com">
+        <br><br>
+
+        <label>ประเภทการวิ่ง:</label>
+        <select name="distance" required>
+            <option value="">-- กรุณาเลือก --</option>
+            <option value="3km">ระยะทาง 3 กิโลเมตร</option>
+            <option value="5km">ระยะทาง 5 กิโลเมตร</option>
+        </select>
+        <br><br>
+
+        <label>ขนาดเสื้อ:</label>
+        <select name="size" required>
+            <option value="">-- เลือกขนาดเสื้อ --</option>
+            <option value="S">S</option>
+            <option value="M">M</option>
+            <option value="L">L</option>
+            <option value="XL">XL</option>
+        </select>
+        <br><br>
+
+        <button type="submit">ส่งใบสมัคร</button>
+        <button type="reset">ยกเลิก</button>
+
+    </form>
+</div>
+</body>
+</html>
